@@ -53,9 +53,9 @@ while True:
             print("No student record found.")
         else:
             for s in students:
-                sid, dob = s["Identity"]
+                s_id, dob = s["Identity"]
                 print(f"""
-                Student ID: {sid}
+                Student ID: {s_id}
                 Student Name: {s['NAME']}
                 Date of Birth: {dob}
                 Age: {s['AGE']}
