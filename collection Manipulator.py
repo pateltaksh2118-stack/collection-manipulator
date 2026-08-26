@@ -93,7 +93,7 @@ while True:
         for s in students:
             if s["Identity"][0] == s_id:
                 found = True
-                print("\n1. Student ID (Immutable)")
+                print("1. Student ID (Immutable)")
                 print("2. Name")
                 print("3. Age")
                 print("4. Grade")
@@ -139,7 +139,7 @@ while True:
             print("Student ID not found.")
 
     elif choice == 5:
-        print("\n--- Subjects Offered ---")
+        print("--- Subjects Offered ---")
         if not subjects:
             print("No subjects added yet.")
         else:
